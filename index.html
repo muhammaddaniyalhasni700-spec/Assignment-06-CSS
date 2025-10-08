@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+ * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #000;
+      padding: 20px;
+      justify-content: center;
+      align-items: center;
+      margin: 80px 400px;
+      
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 600px;
+    
+    }
+
+.row {
+      display: flex;
+      gap: 10px;
+    }
+
+    .box {
+      background-color: #f45a3b;
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Sizes */
+    .big {
+      width: 320px;
+      height: 250px;
+    }
+
+    .small {
+      width: 120px;
+      height: 120px;
+    }
+
+.column {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+</style>
+
+
+</head>
+<body>
+     <div class="container">
+    <!-- Top Row -->
+    <div class="row">
+      <div class="box big">1</div>
+      <div class="column">
+        <div class="row">
+          <div class="box small">2</div>
+          <div class="box small">3</div>
+        </div>
+        <div class="row">
+          <div class="box small">4</div>
+          <div class="box small">5</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Row -->
+    <div class="row">
+      <div class="column">
+        <div class="row">
+          <div class="box small">2</div>
+          <div class="box small">3</div>
+        </div>
+        <div class="row">
+          <div class="box small">4</div>
+          <div class="box small">5</div>
+        </div>
+      </div>
+      <div class="box big">1</div>
+    </div>
+ 
+
+</body>
+</html>
